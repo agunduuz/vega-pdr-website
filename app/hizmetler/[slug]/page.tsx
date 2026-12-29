@@ -10,6 +10,24 @@ import { getServiceBySlug, getAllServiceSlugs } from "@/lib/mdx";
 import CtaBand from "@/components/shared/CtaBand";
 import { SITE_CONFIG } from "@/lib/constants";
 
+const PAINTLESS_BENEFITS = [
+  "Orijinal boya korunur",
+  "Macun ve boya kullanılmaz",
+];
+
+const BENEFITS: Record<string, string[]> = {
+  "boyasiz-gocuk-duzeltme": PAINTLESS_BENEFITS,
+  "dolu-hasari": PAINTLESS_BENEFITS,
+  "lokal-boya": [
+    "Yalnızca hasarlı bölge boyanır",
+    "Panelin geri kalanında boya korunur",
+  ],
+  "kaporta-boya-onarim": [
+    "Kaporta düzeltme ve boya birlikte",
+    "Yöntem hasara göre belirlenir",
+  ],
+};
+
 interface ServicePageProps {
   params: Promise<{
     slug: string;
@@ -56,12 +74,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
   const mdxSource = await serialize(service.content);
 
-  const benefits = [
-    "Orijinal boya korunur",
-    "Aracın değeri düşmez",
-    "Hızlı işlem süresi",
-    "Garanti belgeli",
-  ];
+  const benefits = BENEFITS[slug] ?? [];
 
   return (
     <>

@@ -6,7 +6,7 @@ const PHONE_DIGITS = SITE_CONFIG.phone.replace(/[^\d]/g, "");
 
 const DEFAULT_POINTS = [
   { icon: Camera, text: "Fotoğrafla 15 dakikada ön değerlendirme" },
-  { icon: Timer, text: "Tekil göçüklerde çoğunlukla aynı gün teslim" },
+  { icon: Timer, text: "Onarım süresi hasara göre değişir" },
 ];
 
 interface CtaBandProps {
@@ -25,7 +25,7 @@ interface CtaBandProps {
 export default function CtaBand({
   eyebrow = "Ücretsiz ekspertiz",
   title = "Aracınızı görmeden fiyat vermiyoruz.",
-  description = "Göçüğün yandan çekilmiş bir fotoğrafı çoğu zaman yöntemi ve süreyi söylemeye yeter. Gönderin, 15 dakika içinde dönelim.",
+  description = "Göçüğün yandan çekilmiş bir fotoğrafı çoğu zaman yöntemi ve süreyi söylemeye yeter. Gönderin, 10.00-21.00 arasında 15 dakika içinde dönelim.",
   whatsappMessage = "Merhaba, aracımdaki hasar için fotoğraf gönderip fiyat bilgisi almak istiyorum.",
   primaryLabel = "WhatsApp'tan fotoğraf gönder",
 }: CtaBandProps) {

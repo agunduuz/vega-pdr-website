@@ -203,7 +203,7 @@ ${sanitizedData.message}
                       </p>
                       <p className="text-xs text-green-600 font-medium mt-1 flex items-center gap-1">
                         <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
-                        7/24 Mesaj Gönderebilirsiniz
+                        Mesajlara 10.00-21.00 arası cevap verilir
                       </p>
                     </div>
                   </Link>

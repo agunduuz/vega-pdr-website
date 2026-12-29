@@ -46,10 +46,9 @@ const AboutNarrative = () => {
               </strong>
             </p>
             <p className="text-slate-custom text-base sm:text-lg leading-relaxed">
-              Samsun Sanayi Sitesi&apos;ndeki küçük bir dükkanda başlayan bu
-              yolculuk, bugün şehrin en güvenilir PDR merkezi haline geldi.
-              Bizim için her araç, sahibinin gözünde bir değerdir. Bu yüzden her
-              çekiç darbesinde, her ışık ayarında 40 yıllık birikimimizin izi
+              Sanayide genç yaşta başlayan bu yolculuk, bugün kendi
+              dükkânımızda sürüyor. Bizim için her araç, sahibinin gözünde bir değerdir. Bu yüzden her
+              çekiç darbesinde, her ışık ayarında 40 yılı aşkın birikimimizin izi
               vardır.
             </p>
           </div>
@@ -70,9 +69,8 @@ const AboutNarrative = () => {
             </h2>
             <p className="text-slate-custom text-base sm:text-lg leading-relaxed">
               Geçmişin ustalığına saygı duyarken, geleceğin teknolojisini
-              kucaklıyoruz. Aracınızın boyasına en ufak bir zarar vermeden,
-              fabrika çıkışı orijinalliğine döndürmek için dünyadaki en son PDR
-              tekniklerini ve ekipmanlarını kullanıyoruz.
+              kucaklıyoruz. Uygun göçükleri, orijinal boyayı koruyarak PDR
+              teknikleriyle düzeltiyoruz.
             </p>
             <ul className="space-y-3 mt-2">
               {EQUIPMENT_LIST.map((equipment) => (

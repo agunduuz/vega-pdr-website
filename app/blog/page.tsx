@@ -13,7 +13,7 @@ const SITE_URL =
 export const metadata: Metadata = {
   title: `Blog — Göçük, Boya ve Değer Kaybı Rehberi | ${SITE_CONFIG.fullName}`,
   description:
-    "Boyasız göçük düzeltme ücreti, dolu hasarı, değer kaybı ve PDR yöntemi üzerine atölyeden yazılar. 40 yıllık tecrübeyle hazırlanan pratik rehberler.",
+    "Boyasız göçük düzeltme ücreti, dolu hasarı, değer kaybı ve PDR yöntemi üzerine atölyeden yazılar. 40 yılı aşkın meslek tecrübesiyle hazırlanan pratik rehberler.",
   alternates: {
     canonical: "/blog",
   },

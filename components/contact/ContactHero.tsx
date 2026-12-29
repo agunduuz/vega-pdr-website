@@ -76,8 +76,8 @@ const ContactHero = () => {
 
         <p className="reveal reveal-3 mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
           Aracınızı getirmeden önce hasarın fotoğrafını gönderin; boyasız
-          onarıma uygun olup olmadığını, süreyi ve fiyat aralığını çalışma
-          saatleri içinde 15 dakikada iletelim.
+          onarıma uygun olup olmadığını, süreyi ve fiyat aralığını 10.00-21.00
+          arasında 15 dakikada iletelim.
         </p>
 
         {/* Hızlı eylemler */}

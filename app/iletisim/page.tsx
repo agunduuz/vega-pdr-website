@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     canonical: "/iletisim",
   },
   description:
-    "Samsun'daki boyasız göçük düzeltme hizmetlerimiz için bizimle iletişime geçin. Randevu alın, fiyat teklifi isteyin. WhatsApp, telefon ve email ile 7/24 ulaşabilirsiniz.",
+    "Samsun'daki boyasız göçük düzeltme hizmetlerimiz için bizimle iletişime geçin. Randevu alın, fiyat teklifi isteyin. Mesajlara 10.00-21.00 arasında cevap veriyoruz.",
   openGraph: {
     title: `İletişim | ${SITE_CONFIG.name}`,
     description:
@@ -36,7 +36,7 @@ export default function IletisimPage() {
       <CtaBand
         eyebrow="Kısa yol"
         title="Form doldurmak istemiyorsanız, tek fotoğraf yeterli."
-        description="Göçüğün yandan çekilmiş bir karesini WhatsApp'tan gönderin; yöntemi ve fiyat aralığını 15 dakikada iletelim."
+        description="Göçüğün yandan çekilmiş bir karesini WhatsApp'tan gönderin; yöntemi ve fiyat aralığını 10.00-21.00 arasında 15 dakikada iletelim."
         whatsappMessage="Merhaba, aracımdaki hasarın fotoğrafını gönderiyorum. Bilgi alabilir miyim?"
       />
     </>

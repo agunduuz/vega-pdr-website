@@ -1,27 +1,25 @@
 // components/about/AboutStory.tsx
-import { Award, Users, TrendingUp } from "lucide-react";
+import { Award, Store, TrendingUp } from "lucide-react";
 
 const MILESTONES = [
   {
-    year: "1984",
-    title: "Kalfalıktan Ustalığa",
-    description:
-      "Türkiye Samsun'da kaporta onarımında uzmanlaşarak sektörde tanındık.",
+    stage: "Başlangıç",
+    title: "Sanayide İlk Yıllar",
+    description: "Mesleğe genç yaşta, sanayide çalışarak başladık.",
     icon: TrendingUp,
   },
   {
-    year: "2010",
-    title: "Binlerce Mutlu Müşteri",
+    stage: "Sonrası",
+    title: "Boyasız Göçük Düzeltme",
     description:
-      "Hizmet kalitemizle 10.000'den fazla müşteriye ulaştık ve güven kazandık.",
-    icon: Users,
+      "Kaporta ve boya işlerinin yanında boyasız göçük düzeltme (PDR) de yapıyoruz.",
+    icon: Award,
   },
   {
-    year: "2020",
-    title: "Yeni Serüven PDR Teknolojisi",
-    description:
-      "Artık kaporta onarımında boyasız göçük düzeltme (PDR) hizmeti sunuyoruz.",
-    icon: Award,
+    stage: "Bugün",
+    title: "Kendi Dükkânımız",
+    description: "Bugün Atakum'da, kendi dükkânımızda çalışıyoruz.",
+    icon: Store,
   },
 ];
 
@@ -41,11 +39,11 @@ const AboutStory = () => {
             </span>
           </div>
           <h2 className="text-primary-500 text-3xl sm:text-4xl md:text-5xl font-black mb-4 sm:mb-6">
-            40 Yıllık Başarı Hikayesi
+            40 Yılı Aşkın Meslek Hikâyesi
           </h2>
           <p className="text-slate-custom text-base sm:text-lg md:text-xl leading-relaxed">
-            Dört nesil boyunca aktarılan el işçiliği ve modern teknolojinin
-            mükemmel birleşimi ile aracınıza en iyi hizmeti sunuyoruz.
+            Yılların el işçiliğini bugünün onarım yöntemleriyle
+            birleştiriyoruz.
           </p>
         </div>
 
@@ -71,7 +69,7 @@ const AboutStory = () => {
 
               return (
                 <div
-                  key={milestone.year}
+                  key={milestone.stage}
                   className={`relative lg:grid lg:grid-cols-2 lg:gap-8 ${
                     isEven ? "" : "lg:grid-flow-dense"
                   }`}
@@ -98,7 +96,7 @@ const AboutStory = () => {
                   >
                     <div className="rounded-2xl border border-primary-500/10 bg-background-light p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl hover:shadow-primary-500/10 sm:p-8">
                       <span className="inline-block text-accent text-xl sm:text-2xl font-black mb-2 sm:mb-3">
-                        {milestone.year}
+                        {milestone.stage}
                       </span>
                       <h3 className="text-primary-500 text-xl sm:text-2xl font-bold mb-2 sm:mb-3">
                         {milestone.title}

@@ -7,7 +7,7 @@ import CtaBand from "@/components/shared/CtaBand";
 export const metadata: Metadata = {
   title: `Hizmetlerimiz | ${SITE_CONFIG.fullName}`,
   description:
-    "Boyasız göçük düzeltme, kaporta onarımı ve lokal boya hizmetlerimiz. 40 yıllık tecrübe ile Samsun'da.",
+    "Boyasız göçük düzeltme, kaporta onarımı ve lokal boya hizmetlerimiz. 40 yılı aşkın meslek tecrübesiyle Samsun'da.",
   alternates: {
     canonical: "/hizmetler",
   },

@@ -45,7 +45,7 @@ export default function Gallery() {
           <SectionHeading
             id="gallery-heading"
             eyebrow="Öncesi & sonrası"
-            title="Işık altında bakın: göçüğün olduğu yerde iz yok"
+            title="Işık altında bakın: öncesi ve sonrası"
             description="Boyasız onarımın sonucu, panele yandan vuran ışıkta belli olur. Aşağıdaki kareler atölyemizde tamamlanan işlerden."
             action={
               <Link

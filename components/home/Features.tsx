@@ -29,7 +29,7 @@ export default function Features() {
             id="features-heading"
             eyebrow="Neden Vega"
             title="Aracınızı bize bırakmadan önce bilmeniz gerekenler"
-            description="Onarımın kalitesi kadar, aracınızda bıraktığı iz de önemlidir. Biz iz bırakmayan yöntemi savunuyoruz."
+            description="Onarımın kalitesi kadar, aracınızda bıraktığı iz de önemlidir. Uygun hasarda orijinal boyayı koruyan yöntemi öneriyoruz."
           />
 
           <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">

@@ -2,9 +2,9 @@
 export const SITE_CONFIG = {
   name: "Vega",
   fullName: "Vega Boyasız Göçük Düzeltme",
-  tagline: "40 Yıllık Tecrübe ile Boyasız Göçük Düzeltme",
+  tagline: "40 Yılı Aşkın Meslek Tecrübesiyle Boyasız Göçük Düzeltme",
   description:
-    "Samsun'da 40 yıllık tecrübesiyle boyasız göçük düzeltme (PDR) hizmeti. Dolu hasarı, kapı vuruğu, park hasarı onarımında uzman ekip. Aracınızın değerini koruyoruz.",
+    "Samsun'da 40 yılı aşkın meslek tecrübesiyle boyasız göçük düzeltme (PDR) hizmeti. Dolu hasarı, kapı vuruğu, park hasarı onarımında uzman ekip. Boyasız onarımda orijinal boya korunur.",
   phone: "+90532 267 23 37", // Babanın gerçek numarasını buraya koy
   email: "info@samsunboyasizgocukduzeltme.com",
   address:
@@ -60,16 +60,10 @@ export const SERVICES = [
     id: "boyasiz-gocuk",
     title: "Boyasız Göçük Düzeltme (PDR)",
     description:
-      "Orijinal boyayı koruyarak, aracınızın değerini düşürmeden kaporta hasarı onarımı.",
+      "Orijinal boyayı koruyarak göçük onarımı.",
     icon: "wrench",
     image: "/images/pdr-1.webp",
     slug: "boyasiz-gocuk-duzeltme",
-    features: [
-      "Orijinal boya korunur",
-      "Araç değeri düşmez",
-      "Hızlı işlem süresi",
-      "Mükemmel sonuç garantisi",
-    ],
   },
   {
     id: "kaporta-boya-onarim",
@@ -79,35 +73,23 @@ export const SERVICES = [
     icon: "hammer",
     image: "/images/kaporta-1.webp",
     slug: "kaporta-boya-onarim",
-    features: [
-      "Profesyonel onarım",
-      "Kaliteli malzeme",
-      "Uzman işçilik",
-      "Garanti kapsamında",
-    ],
   },
   {
     id: "lokal-boya",
     title: "Lokal Boya & Rötuş",
     description:
-      "Derin çizikler ve boya hasarları için lokal boya uygulaması. Renk uyumu garantili.",
+      "Derin çizikler ve boya hasarları için lokal boya uygulaması.",
     icon: "paintbrush",
     image: "/images/boya-1.webp",
     slug: "lokal-boya",
-    features: [
-      "Renk tonu uyumu",
-      "Kaliteli boya",
-      "Hızlı teslimat",
-      "Uzun ömürlü",
-    ],
   },
 ];
 
 export const FEATURES = [
   {
     id: "experience",
-    title: "40 Yıllık Tecrübe",
-    description: "Samsun'da dört kuşaktır güvenilir hizmet sunuyoruz.",
+    title: "40 Yılı Aşkın Tecrübe",
+    description: "Genç yaşta sanayide başlayan meslek, bugün kendi dükkânımızda sürüyor.",
     icon: "award",
   },
   {
@@ -118,8 +100,8 @@ export const FEATURES = [
   },
   {
     id: "customer-satisfaction",
-    title: "Müşteri Memnuniyeti",
-    description: "Binlerce mutlu müşteri, yüzlerce başarılı onarım.",
+    title: "Yaptığımız İşler Ortada",
+    description: "Onarımlarımızın öncesini ve sonrasını galeride görebilirsiniz.",
     icon: "thumbs-up",
   },
 ];
@@ -240,113 +222,12 @@ export const GALLERY_ITEMS = [
   },
 ];
 
-// Detaylı hizmet bilgileri
-export const SERVICES_DETAILED = [
-  {
-    id: "boyasiz-gocuk",
-    title: "Boyasız Göçük Düzeltme (PDR)",
-    slug: "boyasiz-gocuk-duzeltme",
-    shortDescription: "Orijinal boyayı koruyarak göçük düzeltme",
-    fullDescription:
-      "Aracınızın orijinal boyasına zarar vermeden, özel aletler ve tekniklerle göçükleri düzeltiyoruz. Dolu hasarı, park göçükleri ve kapı çarpmaları için ideal.",
-    icon: "build_circle",
-    image: "/images/services/pdr-service.jpg",
-    features: [
-      "Orijinal boya korunur",
-      "Aracın değeri düşmez",
-      "Hızlı işlem süresi",
-      "Ücretsiz keşif",
-    ],
-    benefits: [
-      "Boya uyuşmazlığı riski yok",
-      "Daha ekonomik çözüm",
-      "Çevre dostu yöntem",
-    ],
-    process: [
-      "Ücretsiz hasar tespiti",
-      "Fiyat teklifi",
-      "Profesyonel onarım",
-      "Kalite kontrol",
-      "Teslim",
-    ],
-    duration: "Hasar durumuna göre değişir",
-    warranty: "1 yıl garanti",
-    priceRange: "Hasar durumuna göre değişir",
-  },
-  {
-    id: "kaporta-boya-onarim",
-    title: "Kaporta Onarımı",
-    slug: "kaporta-boya-onarim",
-    shortDescription: "Profesyonel kaporta ve çarpma onarımı",
-    fullDescription:
-      "Büyük hasarlar, çarpma sonucu oluşan deformasyonlar ve kaporta değişimleri için uzman kadromuzla hizmet veriyoruz.",
-    icon: "car_crash",
-    image: "/images/services/kaporta-service.jpg",
-    features: [
-      "Orjinal yedek parça",
-      "Ömür boyu iş garantisi",
-      "Sigorta anlaşmaları",
-      "Çekme düzeltme",
-      "Spot kaynak",
-    ],
-    benefits: [
-      "Sıfır km görünüm",
-      "Uzun ömürlü onarım",
-      "Ekspertiz raporu",
-      "Tüm sigorta şirketleri",
-    ],
-    process: [
-      "Detaylı hasar tespiti",
-      "Sigorta işlemleri",
-      "Parça temini",
-      "Kaporta onarımı",
-      "Son kontrol ve teslim",
-    ],
-    duration: "3-7 gün",
-    warranty: "Ömür boyu garanti",
-    priceRange: "Hasar kapsamına göre",
-  },
-  {
-    id: "lokal-boya",
-    title: "Lokal Boya",
-    slug: "lokal-boya",
-    shortDescription: "Bölgesel boya ve rötuş işlemleri",
-    fullDescription:
-      "Çizik, soyulma ve küçük hasarlar için bilgisayar destekli renk eşleştirme sistemiyle kusursuz boya uygulaması.",
-    icon: "palette",
-    image: "/images/services/boya-service.jpg",
-    features: [
-      "Bilgisayarlı renk eşleştirme",
-      "Fırın kurutma",
-      "Nano seramik kaplama",
-      "UV koruma",
-      "Parlaklık garantisi",
-    ],
-    benefits: [
-      "%100 renk uyumu",
-      "Pas koruması",
-      "Uzun ömürlü sonuç",
-      "Hızlı teslimat",
-    ],
-    process: [
-      "Renk tespiti",
-      "Yüzey hazırlığı",
-      "Boya uygulaması",
-      "Fırın kurutma",
-      "Parlatma ve koruma",
-    ],
-    duration: "1-2 gün",
-    warranty: "2 yıl garanti",
-    priceRange: "Boya alanına göre",
-  },
-];
-
 export const SERVICES_PAGE_DATA = [
   {
     id: "pdr",
     title: "Boyasız Göçük Düzeltme (PDR)",
     description:
-      "Orijinal boyayı koruyarak, aracınızda oluşan göçükleri değer kaybı yaşatmadan onarıyoruz. Dolu hasarı ve park kazaları için en ideal çözüm.",
+      "Orijinal boyayı koruyarak, aracınızda oluşan göçükleri onarıyoruz. Dolu hasarı ve park kazaları için uygun bir çözüm.",
     icon: "Wrench",
     image: "/images/services/boyasiz-gocuk-duzeltme.webp",
     slug: "boyasiz-gocuk-duzeltme",
@@ -355,7 +236,7 @@ export const SERVICES_PAGE_DATA = [
     id: "lokal-boya",
     title: "Lokal Boya ve Rötuş",
     description:
-      "Sadece hasarlı bölgeye uygulanan, renk farkı yaratmayan mikro onarım tekniği. Çizikler ve küçük sürtmeler için ekonomik ve hızlı.",
+      "Sadece hasarlı bölgeye uygulanan, rengi çevresine uydurulan mikro onarım tekniği. Çizikler ve küçük sürtmeler için ekonomik.",
     icon: "Droplet",
     image: "/images/services/boya.webp",
     slug: "lokal-boya",
@@ -373,7 +254,7 @@ export const SERVICES_PAGE_DATA = [
     id: "kaporta-boya-onarim",
     title: "Kaporta & Boya Onarımı",
     description:
-      "Çarpma ve kaza sonucu oluşan kaporta hasarlarını, orijinal yedek parçalar ve uzman işçilikle onarıyoruz.",
+      "Çarpma ve kaza sonucu oluşan kaporta hasarlarını onarıyoruz. Parça değişimi gerekiyorsa sigortadan gelen parçaları kullanıyoruz.",
     icon: "Car",
     image: "/images/kaporta-1.webp",
     slug: "kaporta-boya-onarim",
@@ -385,18 +266,18 @@ export const FAQ_DATA = [
     id: "faq-1",
     question: "Onarım süresi ne kadar sürüyor?",
     answer:
-      "Göçük boyutuna ve sayısına bağlı olarak değişmekle birlikte, standart PDR işlemleri genellikle aynı gün içerisinde, 4-6 saat arasında tamamlanmaktadır. Boyalı işlemlerde bu süre 2-3 günü bulabilir. Hasar ve işlem süresi hakkında detaylı bilgi almak için WhatsApp üzerinden bizimle iletişime geçebilirsiniz.",
+      "Onarım süresi; hasarın boyutuna, yerine ve derinliğine göre değişir. Aynı gün biten işler de, 1 haftayı bulan işler de olur. Hasar ve işlem süresi hakkında detaylı bilgi almak için WhatsApp üzerinden bizimle iletişime geçebilirsiniz.",
   },
   {
     id: "faq-2",
     question: "Boyasız göçük düzeltme değer kaybını önler mi?",
     answer:
-      "Evet, kesinlikle. PDR işlemi aracın orijinal boyasına zarar vermez ve Tramer kaydında 'boya işlemi' olarak geçmez. Bu sayede aracınız ikinci el piyasasında değer kaybetmez.",
+      "Boya yapılmadığı için orijinal boya korunur ve boya kalınlığı değişmez. Bu, değer kaybını azaltmaya yardımcı olur.",
   },
   {
     id: "faq-3",
     question: "Garanti veriyor musunuz?",
     answer:
-      "Yaptığımız tüm işçilikler firmamızın garantisi altındadır. İşlem sonrası memnuniyetiniz bizim önceliğimizdir. Özellikle boya koruma ve seramik kaplama işlemlerimiz yazılı garanti belgesi ile teslim edilir.",
+      "Yazılı bir garanti vermiyoruz. Sonuç içinize sinmezse aracınıza yeniden bakar, işlemi tekrar yapabiliriz.",
   },
 ] as const;

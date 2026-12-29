@@ -4,9 +4,8 @@ import { ArrowRight, Camera, MapPin, Star } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const STATS = [
-  { value: "40", label: "yıllık atölye tecrübesi" },
-  { value: "10.000+", label: "onarılan araç" },
-  { value: "1 yıl", label: "işçilik garantisi" },
+  { value: "40+", label: "yıllık meslek tecrübesi" },
+  { value: "15 dk", label: "fotoğrafa ön fiyat (10.00-21.00)" },
 ];
 
 const WHATSAPP_LINK = `https://wa.me/${SITE_CONFIG.phone.replace(
@@ -55,14 +54,14 @@ export default function Hero() {
           </span>
           <span className="flex items-center gap-1.5 text-xs font-semibold text-white/60">
             <Star className="h-3.5 w-3.5 fill-accent text-accent" />
-            1984&apos;ten beri aynı atölye, aynı ustalık
+            40 yılı aşkın meslek tecrübesi
           </span>
         </div>
 
         <h1 className="reveal reveal-1 mt-7 max-w-4xl text-4xl font-black leading-[1.06] text-white text-balance sm:text-5xl lg:text-[4rem]">
           Göçüğü boyamadan,{" "}
           <span className="relative inline-block text-accent">
-            değer kaybettirmeden
+            orijinal boyayı koruyarak
             <span className="absolute -bottom-1 left-0 h-[3px] w-full bg-accent/30" />
           </span>{" "}
           düzeltiyoruz.
@@ -98,7 +97,7 @@ export default function Hero() {
           Ekspertiz ve fiyat teklifi ücretsizdir; karar tamamen sizindir.
         </p>
 
-        <dl className="reveal reveal-5 mt-11 grid max-w-2xl grid-cols-3 gap-6 border-t border-white/10 pt-8">
+        <dl className="reveal reveal-5 mt-11 grid max-w-2xl grid-cols-2 gap-6 border-t border-white/10 pt-8">
           {STATS.map((stat) => (
             <div key={stat.label}>
               <dt className="sr-only">{stat.label}</dt>
