@@ -11,11 +11,11 @@ import AboutWorkshopGallery from "@/components/about/AboutWorkshopGallery";
 export const metadata: Metadata = {
   title: `Hakkımızda | ${SITE_CONFIG.fullName}`,
   description:
-    "1984'ten beri Samsun'da boyasız göçük düzeltme hizmeti veriyoruz. 40 yıllık tecrübemiz ve modern PDR teknolojisiyle aracınızın orijinalliğini koruyoruz.",
+    "Samsun'da boyasız göçük düzeltme hizmeti veriyoruz. 40 yılı aşkın meslek tecrübemizle, uygun hasarlarda aracınızın orijinal boyasını koruyoruz.",
   openGraph: {
     title: `Hakkımızda | ${SITE_CONFIG.name}`,
     description:
-      "1984'ten beri Samsun'da boyasız göçük düzeltme hizmeti veriyoruz. 40 yıllık tecrübemiz ve modern PDR teknolojisiyle aracınızın orijinalliğini koruyoruz.",
+      "Samsun'da boyasız göçük düzeltme hizmeti veriyoruz. 40 yılı aşkın meslek tecrübemizle, uygun hasarlarda aracınızın orijinal boyasını koruyoruz.",
     images: [
       {
         url: "/images/about-og.jpg",
@@ -40,7 +40,7 @@ export default function HakkimizdaPage() {
       <AboutValues />
       <AboutWorkshopGallery />
       <CtaBand
-        title="40 yılın farkını aracınızda görün."
+        title="Aracınızdaki hasara birlikte bakalım."
         whatsappMessage="Merhaba, atölyeniz hakkında bilgi aldım. Aracımdaki hasar için fotoğraf gönderiyorum."
       />
     </>

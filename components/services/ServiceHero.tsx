@@ -61,7 +61,7 @@ export default function ServicesHero() {
         <div className="reveal reveal-1 mt-6 flex items-center gap-3">
           <span className="h-px w-10 bg-accent" />
           <span className="text-xs font-bold uppercase tracking-[0.24em] text-accent">
-            40 yıllık ustalık
+            40 yılı aşkın tecrübe
           </span>
         </div>
 

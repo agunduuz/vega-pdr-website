@@ -4,8 +4,8 @@ import { ArrowRight, Camera, MapPin, Star } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 
 const STATS = [
-  { value: "40", label: "yıllık atölye tecrübesi" },
-  { value: "10.000+", label: "onarılan araç" },
+  { value: "40+", label: "yıllık meslek tecrübesi" },
+  { value: "15 dk", label: "fotoğrafa ön fiyat (10.00-21.00)" },
 ];
 
 const WHATSAPP_LINK = `https://wa.me/${SITE_CONFIG.phone.replace(
@@ -54,7 +54,7 @@ export default function Hero() {
           </span>
           <span className="flex items-center gap-1.5 text-xs font-semibold text-white/60">
             <Star className="h-3.5 w-3.5 fill-accent text-accent" />
-            1984&apos;ten beri aynı atölye, aynı ustalık
+            40 yılı aşkın meslek tecrübesi
           </span>
         </div>
 

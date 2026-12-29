@@ -52,7 +52,7 @@ export default function BlogHero({
 
         <p className="reveal reveal-2 mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg"
         >
-          40 yıldır aynı soruları duyuyoruz: bu göçük boyasız çıkar mı, ücreti
+          Atölyede hep aynı soruları duyuyoruz: bu göçük boyasız çıkar mı, ücreti
           neye göre değişir, dolu hasarında ilk ne yapılmalı? Cevapları
           pazarlama diliyle değil, atölyede gördüğümüz haliyle yazıyoruz.
         </p>

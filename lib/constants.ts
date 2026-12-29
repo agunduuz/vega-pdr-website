@@ -2,9 +2,9 @@
 export const SITE_CONFIG = {
   name: "Vega",
   fullName: "Vega Boyasız Göçük Düzeltme",
-  tagline: "40 Yıllık Tecrübe ile Boyasız Göçük Düzeltme",
+  tagline: "40 Yılı Aşkın Meslek Tecrübesiyle Boyasız Göçük Düzeltme",
   description:
-    "Samsun'da 40 yıllık tecrübesiyle boyasız göçük düzeltme (PDR) hizmeti. Dolu hasarı, kapı vuruğu, park hasarı onarımında uzman ekip. Boyasız onarımda orijinal boya korunur.",
+    "Samsun'da 40 yılı aşkın meslek tecrübesiyle boyasız göçük düzeltme (PDR) hizmeti. Dolu hasarı, kapı vuruğu, park hasarı onarımında uzman ekip. Boyasız onarımda orijinal boya korunur.",
   phone: "+90532 267 23 37", // Babanın gerçek numarasını buraya koy
   email: "info@samsunboyasizgocukduzeltme.com",
   address:
@@ -88,8 +88,8 @@ export const SERVICES = [
 export const FEATURES = [
   {
     id: "experience",
-    title: "40 Yıllık Tecrübe",
-    description: "Samsun'da dört kuşaktır güvenilir hizmet sunuyoruz.",
+    title: "40 Yılı Aşkın Tecrübe",
+    description: "Genç yaşta sanayide başlayan meslek, bugün kendi dükkânımızda sürüyor.",
     icon: "award",
   },
   {
@@ -100,8 +100,8 @@ export const FEATURES = [
   },
   {
     id: "customer-satisfaction",
-    title: "Müşteri Memnuniyeti",
-    description: "Binlerce mutlu müşteri, yüzlerce başarılı onarım.",
+    title: "Yaptığımız İşler Ortada",
+    description: "Onarımlarımızın öncesini ve sonrasını galeride görebilirsiniz.",
     icon: "thumbs-up",
   },
 ];
@@ -254,7 +254,7 @@ export const SERVICES_PAGE_DATA = [
     id: "kaporta-boya-onarim",
     title: "Kaporta & Boya Onarımı",
     description:
-      "Çarpma ve kaza sonucu oluşan kaporta hasarlarını, orijinal yedek parçalar ve uzman işçilikle onarıyoruz.",
+      "Çarpma ve kaza sonucu oluşan kaporta hasarlarını onarıyoruz. Parça değişimi gerekiyorsa sigortadan gelen parçaları kullanıyoruz.",
     icon: "Car",
     image: "/images/kaporta-1.webp",
     slug: "kaporta-boya-onarim",

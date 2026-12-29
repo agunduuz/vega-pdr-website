@@ -34,7 +34,7 @@ const AboutHero = () => {
             <div className="reveal reveal-1 flex items-center gap-3">
               <span className="h-px w-10 bg-accent" />
               <span className="text-xs font-bold uppercase tracking-[0.24em] text-accent">
-                1984&apos;ten beri
+                40 yılı aşkın tecrübe
               </span>
             </div>
 
@@ -48,7 +48,7 @@ const AboutHero = () => {
             </h1>
 
             <p className="reveal reveal-3 mt-6 max-w-xl text-base leading-relaxed text-white/70 sm:text-lg">
-              Samsun&apos;da dört kuşaktır aynı işi yapıyoruz: paneli boyamadan,
+              Uygun göçüklerde yöntemimiz belli: paneli boyamadan,
               macun sürmeden, metalin kendi hafızasıyla yerine oturtarak.
               Aracınızın orijinalliği bizim için bir tercih değil, çalışma
               biçimimizin sonucu.
@@ -93,10 +93,10 @@ const AboutHero = () => {
             <div className="absolute -bottom-5 -left-3 z-20 max-w-[190px] rounded-2xl border border-primary-500/10 bg-white p-5 shadow-2xl sm:-left-6 lg:-left-10">
               <div className="flex items-center gap-2">
                 <Star className="h-7 w-7 fill-accent text-accent" />
-                <span className="text-4xl font-black text-primary-500">40</span>
+                <span className="text-4xl font-black text-primary-500">40+</span>
               </div>
               <p className="mt-2 text-xs font-semibold leading-tight text-slate-custom">
-                yıllık atölye tecrübesi, on binlerce onarılan panel
+                yıllık meslek tecrübesi
               </p>
             </div>
           </div>

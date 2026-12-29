@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     canonical: "/galeri",
   },
   description:
-    "40 yıllık tecrübemizle gerçekleştirdiğimiz boyasız göçük düzeltme çalışmalarımızı görüntüleyin. Öncesi ve sonrası fotoğraflar, dolu hasarı, kapı vuruğu, park hasarı onarımları.",
+    "Atölyemizde yaptığımız boyasız göçük düzeltme çalışmalarımızı görüntüleyin. Öncesi ve sonrası fotoğraflar, dolu hasarı, kapı vuruğu, park hasarı onarımları.",
   openGraph: {
     title: `Galeri | ${SITE_CONFIG.name}`,
     description:
-      "40 yıllık tecrübemizle gerçekleştirdiğimiz boyasız göçük düzeltme çalışmalarımızı görüntüleyin.",
+      "Atölyemizde yaptığımız boyasız göçük düzeltme çalışmalarımızı görüntüleyin.",
     images: [
       {
         url: "/images/gallery-og.jpg",

@@ -46,10 +46,9 @@ const AboutNarrative = () => {
               </strong>
             </p>
             <p className="text-slate-custom text-base sm:text-lg leading-relaxed">
-              Samsun Sanayi Sitesi&apos;ndeki küçük bir dükkanda başlayan bu
-              yolculuk bugün de sürüyor.
-              Bizim için her araç, sahibinin gözünde bir değerdir. Bu yüzden her
-              çekiç darbesinde, her ışık ayarında 40 yıllık birikimimizin izi
+              Sanayide genç yaşta başlayan bu yolculuk, bugün kendi
+              dükkânımızda sürüyor. Bizim için her araç, sahibinin gözünde bir değerdir. Bu yüzden her
+              çekiç darbesinde, her ışık ayarında 40 yılı aşkın birikimimizin izi
               vardır.
             </p>
           </div>
