@@ -1,17 +1,16 @@
-import { Clock3, Camera, ShieldCheck, Wallet } from "lucide-react";
+import { Clock3, Camera, ShieldCheck } from "lucide-react";
 
 const SIGNALS = [
   { icon: Camera, title: "Ücretsiz ekspertiz", detail: "Fotoğrafla 15 dk'da ön fiyat" },
-  { icon: ShieldCheck, title: "1 yıl garanti", detail: "Yazılı işçilik garantisi" },
-  { icon: Clock3, title: "Aynı gün teslim", detail: "Tekil göçüklerde 4-6 saat" },
-  { icon: Wallet, title: "Değer kaybı yok", detail: "Boya kaydı oluşturmaz" },
+  { icon: Clock3, title: "Süre hasara göre değişir", detail: "Boyut, yer ve derinlik belirler" },
+  { icon: ShieldCheck, title: "Orijinal boya korunur", detail: "Boyasız onarımda" },
 ];
 
-/** Hero'nun hemen altında güven veren dört sinyal. */
+/** Hero'nun hemen altında öne çıkan üç bilgi. */
 export default function TrustStrip() {
   return (
-    <section className="border-b border-primary-500/10 bg-white" aria-label="Güvence bilgileri">
-      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px overflow-hidden px-4 md:grid-cols-4 md:px-10">
+    <section className="border-b border-primary-500/10 bg-white" aria-label="Öne çıkan bilgiler">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-px overflow-hidden px-4 sm:grid-cols-3 md:px-10">
         {SIGNALS.map(({ icon: Icon, title, detail }) => (
           <div
             key={title}

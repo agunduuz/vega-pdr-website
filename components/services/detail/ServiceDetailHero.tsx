@@ -18,7 +18,7 @@ const ServiceDetailHero = memo(function ServiceDetailHero({
   title,
   subtitle,
   description,
-  badge = "En Çok Tercih Edilen Hizmet",
+  badge,
   image,
 }: ServiceDetailHeroProps) {
   const shouldReduceMotionRaw = useReducedMotion();

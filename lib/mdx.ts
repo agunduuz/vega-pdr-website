@@ -12,7 +12,6 @@ export interface ServiceMDXData {
   badge?: string;
   featuredImage: string;
   duration: string;
-  warranty: string;
   priceRange: string;
   content: string;
 }
@@ -42,7 +41,6 @@ export async function getServiceBySlug(
       badge: data.badge,
       featuredImage: data.featuredImage,
       duration: data.duration,
-      warranty: data.warranty,
       priceRange: data.priceRange,
       content,
     };

@@ -12,13 +12,13 @@ const VALUES = [
     icon: Diamond,
     title: "Değer Koruma",
     description:
-      "Aracınızın orijinalliğini bozmadan onarım yapıyoruz. Böylece aracınızın ikinci el değeri asla düşmüyor.",
+      "Boyasız onarımda orijinal boyayı koruyoruz. Bu, ikinci el değerini korumaya yardımcı olur.",
   },
   {
     icon: Clock,
-    title: "Hızlı Teslimat",
+    title: "Onarım Süresi",
     description:
-      "Zamanınızın değerli olduğunu biliyoruz. İşlemlerinizi mümkün olan en kısa sürede tamamlayarak size zaman kazandırıyoruz.",
+      "Onarım süresi; hasarın boyutuna, yerine ve derinliğine göre değişir. Aynı gün biten işler de, 1 haftayı bulan işler de olur.",
   },
 ];
 

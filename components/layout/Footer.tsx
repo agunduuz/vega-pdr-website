@@ -65,7 +65,7 @@ const Footer = memo(function Footer() {
 
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/60">
               Samsun Atakum&apos;da 40 yıldır boyasız göçük düzeltme yapıyoruz.
-              Fabrika boyasına dokunmadan, değer kaybettirmeden.
+              Fabrika boyasını koruyarak.
             </p>
 
             <Link

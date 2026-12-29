@@ -45,7 +45,7 @@ const AboutStory = () => {
           </h2>
           <p className="text-slate-custom text-base sm:text-lg md:text-xl leading-relaxed">
             Dört nesil boyunca aktarılan el işçiliği ve modern teknolojinin
-            mükemmel birleşimi ile aracınıza en iyi hizmeti sunuyoruz.
+            birleşimi ile aracınıza hizmet sunuyoruz.
           </p>
         </div>
 

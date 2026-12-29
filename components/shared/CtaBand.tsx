@@ -6,7 +6,7 @@ const PHONE_DIGITS = SITE_CONFIG.phone.replace(/[^\d]/g, "");
 
 const DEFAULT_POINTS = [
   { icon: Camera, text: "Fotoğrafla 15 dakikada ön değerlendirme" },
-  { icon: Timer, text: "Tekil göçüklerde çoğunlukla aynı gün teslim" },
+  { icon: Timer, text: "Onarım süresi hasara göre değişir" },
 ];
 
 interface CtaBandProps {
